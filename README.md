@@ -1,14 +1,23 @@
 # iCET Student Management System
 
 [![Java CI](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/sasirubandara/iCET-student-management-system?label=release)](https://github.com/sasirubandara/iCET-student-management-system/releases/latest)
 
 A Java command-line application for registering students, managing batches and checking eligibility for industry training. I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
+
+**[Download the executable JAR (v1.0.0)](https://github.com/sasirubandara/iCET-student-management-system/releases/download/v1.0.0/icet-student-management-system-1.0.0.jar)** · [Release notes](https://github.com/sasirubandara/iCET-student-management-system/releases/tag/v1.0.0) · [SHA-256 checksum](https://github.com/sasirubandara/iCET-student-management-system/releases/download/v1.0.0/icet-student-management-system-1.0.0.jar.sha256)
+
+With Java 21 or later installed, open a terminal in the download folder and run
+
+```sh
+java -jar icet-student-management-system-1.0.0.jar
+```
 
 The program starts with **150 demo students across six batches**. It uses only the Java standard library and stores records in memory. Restarting the program resets all changes.
 
 ![Student profile showing PRF marks of 85, DBMS marks of 66 and a GPA of 3.5](docs/images/student-profile.svg)
 
-## Run locally
+## Run from source
 
 With Git and JDK 21 installed, run these commands in a terminal.
 
