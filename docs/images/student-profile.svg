@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="384" viewBox="0 0 812 384"><title>iCET • student-profile</title><rect width="100%" height="100%" rx="12" fill="#101925"/><g font-family="DejaVu Sans Mono,monospace" font-size="16" xml:space="preserve"><text x="32" y="32" font-size="14" fill="#aec3dc">iCET  /  Student Management System  ·  Java 21</text><path d="M0 49H812" stroke="#34485f"/>
+<text x="32" y="82" fill="#647991">-------------------------------------------------------------------------</text>
+<text x="32" y="105" fill="#8be0ce">|                         View Student&#x27;s Profile                        |</text>
+<text x="32" y="128" fill="#647991">-------------------------------------------------------------------------</text>
+<text x="32" y="151" fill="#e0e9f6"></text>
+<text x="32" y="174" fill="#e0e9f6"></text>
+<text x="32" y="197" fill="#e0e9f6">        Registration No     : PR24105001</text>
+<text x="32" y="220" fill="#e0e9f6">        Student Name        : Demo Student AA</text>
+<text x="32" y="243" fill="#e0e9f6">        Student NIC         : 000000000001</text>
+<text x="32" y="266" fill="#e0e9f6">        Student PRF Marks   : 85</text>
+<text x="32" y="289" fill="#e0e9f6">        Student DBMS Marks  : 66</text>
+<text x="32" y="312" fill="#8be0ce">        Student GPA         : 3.5</text>
+<text x="32" y="335" fill="#e0e9f6"></text>
+<text x="32" y="358" fill="#e0e9f6">Do you want to search another student details (Y/N): </text></g></svg>

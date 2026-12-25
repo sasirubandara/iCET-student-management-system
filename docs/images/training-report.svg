@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="361" viewBox="0 0 1070 361"><title>iCET • training-report</title><rect width="100%" height="100%" rx="12" fill="#101925"/><g font-family="DejaVu Sans Mono,monospace" font-size="16" xml:space="preserve"><text x="32" y="32" font-size="14" fill="#aec3dc">iCET  /  Student Management System  ·  Java 21</text><path d="M0 49H1070" stroke="#34485f"/>
+<text x="32" y="82" fill="#647991">----------------------------------------------------------------------------------------------------</text>
+<text x="32" y="105" fill="#8be0ce">|                               Industry Training Eligibility Report                               |</text>
+<text x="32" y="128" fill="#647991">----------------------------------------------------------------------------------------------------</text>
+<text x="32" y="151" fill="#e0e9f6"></text>
+<text x="32" y="174" fill="#647991">----------------------------------------------------------------------------------------------------</text>
+<text x="32" y="197" fill="#e0e9f6">No    Registration No  Student Name                 NIC           Batch   PRF Marks  DBMS Marks GPA</text>
+<text x="32" y="220" fill="#647991">----------------------------------------------------------------------------------------------------</text>
+<text x="32" y="243" fill="#8be0ce">1     PR24105001       Demo Student AA              000000000001  105     85         66         3.50</text>
+<text x="32" y="266" fill="#e0e9f6">2     PR24105007       Demo Student FC              000000000007  105     60         88         3.35</text>
+<text x="32" y="289" fill="#e0e9f6">3     PR24105009       Demo Student CY              000000000009  105     95         79         3.98</text>
+<text x="32" y="312" fill="#e0e9f6">4     OR24105015       Demo Student CG              000000000015  105     88         92         4.13</text>
+<text x="32" y="335" fill="#e0e9f6">5     PR24105017       Demo Student AC              000000000017  105     73         84         3.65</text>
+</g></svg>

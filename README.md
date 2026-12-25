@@ -1,37 +1,59 @@
 # iCET Student Management System
 
-Java command-line application built for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
+A Java command-line application for registering students, managing batches and checking eligibility for industry training. I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
 
-The program follows a student from batch enrollment through grade entry and industry training eligibility. It runs in a terminal using only the Java standard library.
+The program starts with **150 demo students across six batches**. It uses only the Java standard library and stores records in memory. Restarting the program resets all changes.
+
+![Student profile showing PRF marks of 85, DBMS marks of 66 and a GPA of 3.5](docs/images/student-profile.svg)
 
 ## Run locally
 
-From the repository root with JDK 21 installed, run
+With Git and JDK 21 installed, run these commands in a terminal.
 
 ```sh
+git clone https://github.com/sasirubandara/iCET-student-management-system.git
+cd iCET-student-management-system
 java src/StudentManagementSystem.java
 ```
 
-For a quick demo, select **4 → 1** to view the registration report. Enter **Y** to return home and **5** to exit.
+## Try the demo
 
-## Features
+Follow one student from their profile to the industry training report. Press Enter after each input.
 
-| Menu | What you can do |
+| Step | Input | Expected result |
+| --- | --- | --- |
+| Open Student Management → View Student Profile | `1` → `3` | The program asks for a registration number. |
+| Find the student | `PR24105001` | Demo Student AA has a GPA of 3.5. |
+| Return home and open Report Generator → Industry Training Eligibility Report | `N` → `4` → `3` | The same student appears in the first row. |
+| Return home and exit | `Y` → `5` | The program closes. |
+
+**Why does this student qualify?** The program converts each mark to grade points before averaging. A PRF mark of 85 gives 4.00 points, and a DBMS mark of 66 gives 3.00. The resulting GPA of **3.50** exceeds 3.25, and both marks exceed 50. All three conditions must hold.
+
+<details>
+<summary>View the first five rows of the eligibility report</summary>
+
+![Training eligibility report with PR24105001 in the first row and a GPA of 3.50](docs/images/training-report.svg)
+
+</details>
+
+*Both previews use program output with color added for readability. Student names and national identity card numbers are placeholders.*
+
+## Main menu
+
+| Option | What you can do |
 | --- | --- |
-| Student Management | Register, find, edit and delete student profiles. Generate sequential registration numbers for physical and online students. |
-| Batch Management | Create batches, open or close enrollment and check student counts. |
-| Grade Management | Record PRF and DBMS marks and calculate GPA. |
-| Report Generator | List students alphabetically, filter by batch or check industry training eligibility. |
+| 1 · Student Management | Register students, look up profiles, update details and delete records. |
+| 2 · Batch Management | Create batches, open or close enrollment and check student counts. |
+| 3 · Grade Management | Update marks for Programming Fundamentals (PRF) and Database Management Systems (DBMS). |
+| 4 · Report Generator | List students alphabetically, filter by batch or identify students eligible for industry training. |
 
-Industry training eligibility requires a GPA above 3.25 and marks above 50 in each module.
+## How it works
 
-## How the reports work
+The [Java source](src/StudentManagementSystem.java) demonstrates three ways to manage related records using arrays and methods.
 
-Each student occupies the same index across parallel arrays for registration numbers, NICs, names and marks. For the alphabetical report, `alphabeticalOrder()` sorts an array of indices. The report reads each student's details through those indices, keeping names and grades paired without changing the original record order.
-
-## Demo data
-
-The application starts with 150 records across six batches. This copy uses placeholder names and NIC numbers. Data lives in memory, so restarting the program resets all changes.
+- **Registration numbers.** `loadLastStudentNumbers()` finds the highest existing sequence number in each batch. `generateRegistrationNo()` uses the next number with a `PR` prefix for physical lectures or `OR` for online lectures. Both modes share the batch sequence.
+- **Record consistency.** Five parallel arrays hold registration numbers, identity numbers, names and two sets of marks. Adding or removing a student resizes all five together so each index continues to identify one student.
+- **Alphabetical reporting.** `alphabeticalOrder()` uses bubble sort on an array of indices. It compares names without regard to case and swaps indices, leaving the underlying records in their original order. For 150 students, the nested loops make 11,175 comparisons.
 
 ## Related project
 
