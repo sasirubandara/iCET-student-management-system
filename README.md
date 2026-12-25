@@ -1,5 +1,7 @@
 # iCET Student Management System
 
+[![Java CI](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml)
+
 A Java command-line application for registering students, managing batches and checking eligibility for industry training. I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
 
 The program starts with **150 demo students across six batches**. It uses only the Java standard library and stores records in memory. Restarting the program resets all changes.
