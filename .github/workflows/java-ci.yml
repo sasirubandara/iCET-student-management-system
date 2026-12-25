@@ -1,0 +1,53 @@
+name: Java CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Compile and smoke test (Java 21)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Compile Java source
+        run: javac -encoding UTF-8 -d build src/StudentManagementSystem.java
+
+      - name: Check profile, training eligibility and exit
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Follow the README demo in a single session.
+          printf '1\n3\nPR24105001\nN\n4\n3\nY\n5\n' |
+            timeout 20s java -Duser.language=en -Duser.country=US -cp build StudentManagementSystem > demo.log
+          grep -F 'iCET Student Management System' demo.log
+          grep -E 'Registration No +: PR24105001$' demo.log
+          grep -E 'Student GPA +: 3\.5$' demo.log
+          grep -F 'Industry Training Eligibility Report' demo.log
+          grep -E '^[0-9]+ +PR24105001 +.* +85 +66 +3\.50$' demo.log
+          if grep -q 'PR24105002' demo.log; then
+            echo 'Ineligible student PR24105002 appeared in the report'
+            exit 1
+          fi
+          grep -F 'You left the program' demo.log
+
+      - name: Check alphabetical registration report
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '4\n1\nY\n5\n' |
+            timeout 20s java -cp build StudentManagementSystem > registration.log
+          grep -F 'Student Registration Report' registration.log
+          awk '$2 ~ /^(PR|OR)[0-9]+$/ { print $3, $4, $5 }' registration.log > names.txt
+          test "$(wc -l < names.txt)" -eq 150
+          LC_ALL=C sort -c names.txt
+          grep -F 'You left the program' registration.log
