@@ -3,7 +3,7 @@
 [![Java CI](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/sasirubandara/iCET-student-management-system?label=release)](https://github.com/sasirubandara/iCET-student-management-system/releases/latest)
 
-Register students, enter marks and generate a ranked list of students eligible for industry training. This Java console application calculates GPAs and sorts reports using arrays and the Java standard library.
+Register students, enter marks and check who qualifies for industry training. This Java console application calculates GPAs from two subjects and uses bubble sort to list students alphabetically without rearranging their records.
 
 I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
 
