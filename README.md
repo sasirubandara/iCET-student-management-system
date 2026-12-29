@@ -1,9 +1,13 @@
-# iCET Student Management System
+# iCET Student Management System (Java CLI)
 
 [![Java CI](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml/badge.svg?branch=main)](https://github.com/sasirubandara/iCET-student-management-system/actions/workflows/java-ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/sasirubandara/iCET-student-management-system?label=release)](https://github.com/sasirubandara/iCET-student-management-system/releases/latest)
 
-A Java command-line application for registering students, managing batches and checking eligibility for industry training. I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
+Register students, enter marks and generate a ranked list of students eligible for industry training. This Java console application calculates GPAs and sorts reports using arrays and the Java standard library.
+
+I built it for my **Programming Fundamentals (PRF) final coursework** at the Institute of Computer Engineering Technology (iCET).
+
+[Try the demo](#try-the-demo) · [Run from source](#run-from-source) · [How the algorithms work](#how-it-works)
 
 **[Download the executable JAR (v1.0.0)](https://github.com/sasirubandara/iCET-student-management-system/releases/download/v1.0.0/icet-student-management-system-1.0.0.jar)** · [Release notes](https://github.com/sasirubandara/iCET-student-management-system/releases/tag/v1.0.0) · [SHA-256 checksum](https://github.com/sasirubandara/iCET-student-management-system/releases/download/v1.0.0/icet-student-management-system-1.0.0.jar.sha256)
 
