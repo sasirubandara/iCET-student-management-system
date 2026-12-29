@@ -19,6 +19,10 @@ java -jar icet-student-management-system-1.0.0.jar
 
 The program starts with **150 demo students across six batches**. It uses only the Java standard library and stores records in memory. Restarting the program resets all changes.
 
+## Console preview
+
+**Student profile** · Demo student `PR24105001` earned a GPA of 3.50. [Follow this student through the demo](#try-the-demo).
+
 ![Student profile showing PRF marks of 85, DBMS marks of 66 and a GPA of 3.5](docs/images/student-profile.svg)
 
 ## Run from source
@@ -44,12 +48,9 @@ Follow one student from their profile to the industry training report. Press Ent
 
 **Why does this student qualify?** The program converts each mark to grade points before averaging. A PRF mark of 85 gives 4.00 points, and a DBMS mark of 66 gives 3.00. The resulting GPA of **3.50** exceeds 3.25, and both marks exceed 50. All three conditions must hold.
 
-<details>
-<summary>View the first five rows of the eligibility report</summary>
+**Industry training eligibility** · Find `PR24105001` in the first row of the report.
 
 ![Training eligibility report with PR24105001 in the first row and a GPA of 3.50](docs/images/training-report.svg)
-
-</details>
 
 *Both previews use program output with color added for readability. Student names and national identity card numbers are placeholders.*
 
